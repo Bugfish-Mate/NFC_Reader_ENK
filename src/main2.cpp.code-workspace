@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../OneDrive - HTL-Kapfenberg/Desktop/SEN 4BHET"
+		},
+		{
+			"name": "I2C-Project",
+			"path": "../../I2C-Project"
+		},
+		{
+			"name": "esp32test",
+			"path": "../../esp32test"
+		},
+		{
+			"name": "esp32_web_testung",
+			"path": "../../esp32_web_testung"
+		},
+		{
+			"name": "NFC_Reader_ENK",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
